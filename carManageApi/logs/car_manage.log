@@ -1,0 +1,101 @@
+2026-03-28 22:42:45.656  INFO 17108 --- [main] o.e.c.CarManageApiApplication            : Starting CarManageApiApplication using Java 1.8.0_65 on LAPTOP-F9P4CO97 with PID 17108 (C:\Users\l\Desktop\停车管理系统\carManageApi\target\classes started by l in C:\Users\l\Desktop\停车管理系统\carManageApi)
+2026-03-28 22:42:45.660 DEBUG 17108 --- [main] o.e.c.CarManageApiApplication            : Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-28 22:42:45.660  INFO 17108 --- [main] o.e.c.CarManageApiApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-28 22:42:46.068  INFO 17108 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-28 22:42:46.121  INFO 17108 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 5 JPA repository interfaces.
+2026-03-28 22:42:47.703  INFO 17108 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-03-28 22:42:47.703  INFO 17108 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [2.0.8] using APR version [1.7.4].
+2026-03-28 22:42:47.703  INFO 17108 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+2026-03-28 22:42:47.703  INFO 17108 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2026-03-28 22:42:47.709  INFO 17108 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-03-28 22:42:47.714  INFO 17108 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-28 22:42:47.714  INFO 17108 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-28 22:42:47.836  INFO 17108 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-28 22:42:47.836  INFO 17108 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2141 ms
+2026-03-28 22:42:47.927  INFO 17108 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-28 22:42:47.952  INFO 17108 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-28 22:42:48.028  INFO 17108 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-28 22:42:48.135  INFO 17108 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Starting...
+2026-03-28 22:42:48.240  INFO 17108 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Start completed.
+2026-03-28 22:42:48.247  INFO 17108 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2026-03-28 22:42:48.636  INFO 17108 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-28 22:42:48.646  INFO 17108 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 22:42:48.944  WARN 17108 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-28 22:42:49.105  INFO 17108 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-03-28 22:42:49.111  INFO 17108 --- [main] o.e.c.CarManageApiApplication            : Started CarManageApiApplication in 3.718 seconds (JVM running for 4.034)
+2026-03-28 22:43:50.239  INFO 17108 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 22:43:50.239  INFO 17108 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown initiated...
+2026-03-28 22:43:50.243  INFO 17108 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown completed.
+2026-03-28 23:05:37.084  INFO 42544 --- [main] o.e.c.CarManageApiApplication            : Starting CarManageApiApplication using Java 1.8.0_65 on LAPTOP-F9P4CO97 with PID 42544 (C:\Users\l\Desktop\停车管理系统\carManageApi\target\classes started by l in C:\Users\l\Desktop\停车管理系统\carManageApi)
+2026-03-28 23:05:37.093 DEBUG 42544 --- [main] o.e.c.CarManageApiApplication            : Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-28 23:05:37.093  INFO 42544 --- [main] o.e.c.CarManageApiApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-28 23:05:37.587  INFO 42544 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-28 23:05:37.649  INFO 42544 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 5 JPA repository interfaces.
+2026-03-28 23:05:39.858  INFO 42544 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-03-28 23:05:39.860  INFO 42544 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [2.0.8] using APR version [1.7.4].
+2026-03-28 23:05:39.860  INFO 42544 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+2026-03-28 23:05:39.861  INFO 42544 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2026-03-28 23:05:39.867  INFO 42544 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-03-28 23:05:39.876  INFO 42544 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-28 23:05:39.876  INFO 42544 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-28 23:05:40.036  INFO 42544 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-03-28 23:05:40.036  INFO 42544 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2906 ms
+2026-03-28 23:05:40.150  INFO 42544 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-28 23:05:40.182  INFO 42544 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-28 23:05:40.286  INFO 42544 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-28 23:05:40.412  INFO 42544 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Starting...
+2026-03-28 23:05:40.533  INFO 42544 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Start completed.
+2026-03-28 23:05:40.542  INFO 42544 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2026-03-28 23:05:41.012  INFO 42544 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-28 23:05:41.021  INFO 42544 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 23:05:41.352  WARN 42544 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-28 23:05:41.542  WARN 42544 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+2026-03-28 23:05:41.544  INFO 42544 --- [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 23:05:41.546  INFO 42544 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown initiated...
+2026-03-28 23:05:41.550  INFO 42544 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown completed.
+2026-03-28 23:05:41.551  INFO 42544 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-28 23:05:41.560  INFO 42544 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-28 23:05:41.575 ERROR 42544 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-03-28 23:06:36.802  INFO 2776 --- [main] o.e.c.CarManageApiApplication            : Starting CarManageApiApplication using Java 1.8.0_65 on LAPTOP-F9P4CO97 with PID 2776 (C:\Users\l\Desktop\停车管理系统\carManageApi\target\classes started by l in C:\Users\l\Desktop\停车管理系统\carManageApi)
+2026-03-28 23:06:36.803 DEBUG 2776 --- [main] o.e.c.CarManageApiApplication            : Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-28 23:06:36.803  INFO 2776 --- [main] o.e.c.CarManageApiApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-28 23:06:37.239  INFO 2776 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-28 23:06:37.298  INFO 2776 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 5 JPA repository interfaces.
+2026-03-28 23:06:39.473  INFO 2776 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-03-28 23:06:39.474  INFO 2776 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [2.0.8] using APR version [1.7.4].
+2026-03-28 23:06:39.474  INFO 2776 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+2026-03-28 23:06:39.475  INFO 2776 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2026-03-28 23:06:39.481  INFO 2776 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-03-28 23:06:39.487  INFO 2776 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-28 23:06:39.487  INFO 2776 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-28 23:06:39.611  INFO 2776 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-03-28 23:06:39.611  INFO 2776 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2769 ms
+2026-03-28 23:06:39.715  INFO 2776 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-28 23:06:39.747  INFO 2776 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-28 23:06:39.835  INFO 2776 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-28 23:06:39.952  INFO 2776 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Starting...
+2026-03-28 23:06:40.065  INFO 2776 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariCP - Start completed.
+2026-03-28 23:06:40.073  INFO 2776 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2026-03-28 23:06:40.510  INFO 2776 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-28 23:06:40.519  INFO 2776 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 23:06:40.855  WARN 2776 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-28 23:06:41.062  INFO 2776 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-28 23:06:41.069  INFO 2776 --- [main] o.e.c.CarManageApiApplication            : Started CarManageApiApplication in 4.547 seconds (JVM running for 4.875)
+2026-03-28 23:08:07.633  INFO 2776 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28 23:08:07.634  INFO 2776 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown initiated...
+2026-03-28 23:08:07.638  INFO 2776 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariCP - Shutdown completed.
